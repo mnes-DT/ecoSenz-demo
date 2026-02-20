@@ -1,0 +1,153 @@
+{
+  "devices": [
+    {
+      "id": 1,
+      "name": "AC Junction Box Main",
+      "location": "HAVAC System",
+      "type": "Climate",
+      "power": 18.5,
+      "enabled": true,
+      "temperature": 22,
+      "icon": "❄️"
+    },
+    {
+      "id": 2,
+      "name": "Conference Room",
+      "location":"HAVAC System",
+      "type": "Climate",
+      "power": 20.2,
+      "enabled": true,
+      "temperature": 24,
+      "icon": "❄️"
+    },
+    {
+      "id": 3,
+      "name": "Controls People Bay",
+      "location": "HAVAC System",
+      "type": "Climate",
+      "power": 15.8,
+      "enabled": true,
+      "temperature": 80,
+      "icon": "❄️"
+    },
+    {
+      "id": 4,
+      "name": "Lights Junction Box",
+      "location": "Lightning",
+      "type": "Lighting",
+      "power": 8.2,
+      "enabled": true,
+      "brightness": 75,
+      "icon": "💡"
+    },
+    {
+      "id": 5,
+      "name": "MEP People Bay",
+      "location": "HAVAC System",
+      "type": "Climate",
+      "power": 7.8,
+      "enabled": true,
+      "temperature": 70,
+     "icon": "❄️"
+    },
+    {
+      "id": 6,
+      "name": "AC Outdoor 1",
+      "location": "HAVAC System",
+     "type": "Climate",
+      "power": 7.8,
+      "enabled": true,
+      "temperature": 70,
+     "icon": "❄️"
+    },
+    {
+      "id": 7,
+      "name": "AC Outdoor 2",
+      "location": "HAVAC System",
+     "type": "Climate",
+      "power": 7.8,
+      "enabled": true,
+      "temperature": 70,
+     "icon": "❄️"
+    },
+    {
+      "id": 8,
+      "name": "Pantry 2",
+      "location": "Cafeteria",
+      "type": "Equipment",
+      "power": 5.2,
+      "enabled": true,
+     "icon": "☕"
+    },
+    {
+      "id": 9,
+      "name": "Reception Ac",
+      "location": "HAVAC System",
+       "type": "Climate",
+      "power": 7.8,
+      "enabled": true,
+      "temperature": 70,
+     "icon": "❄️"
+    },
+    {
+      "id": 10,
+      "name": "Sales People Bay",
+      "location": "HAVAC System",
+       "type": "Climate",
+      "power": 7.8,
+      "enabled": true,
+      "temperature": 70,
+     "icon": "❄️"
+    },
+       {
+      "id": 11,
+      "name": "SCM People Bay",
+      "location": "HAVAC System",
+     "type": "Climate",
+      "power": 7.8,
+      "enabled": true,
+      "temperature": 70,
+     "icon": "❄️"
+    },
+       {
+      "id": 12,
+      "name": "Server Room Ac 1",
+      "location": "Data Center",
+       "type": "Climate",
+      "power": 7.8,
+      "enabled": true,
+      "temperature": 70,
+     "icon": "❄️"
+    },
+       {
+      "id": 13,
+      "name": "Server Room Ac 2",
+      "location": "Data Center",
+     "type": "Climate",
+      "power": 7.8,
+      "enabled": true,
+      "temperature": 70,
+     "icon": "❄️"
+    },
+       {
+      "id": 14,
+      "name": "Under Stairs",
+      "location": "Utility",
+      "type": "Climate",
+      "power": 7.8,
+      "enabled": true,
+      "temperature": 70,
+     "icon": "❄️"
+    },
+       {
+      "id": 15,
+      "name": "Ups Jb",
+      "location": "Utility",
+      "type": "Climate",
+      "power": 7.8,
+      "enabled": true,
+      "temperature": 70,
+     "icon": "❄️"
+    }
+  ]
+}

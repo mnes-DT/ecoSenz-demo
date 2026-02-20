@@ -1,0 +1,68 @@
+{
+  "liveMonitoring": {
+    "energyLineGraph": [
+      {"time": "00:00", "usageKW": 0.35},
+      {"time": "00:15", "usageKW": 0.25},
+      {"time": "00:30", "usageKW": 0.40},
+      {"time": "00:45", "usageKW": 0.30},
+      {"time": "01:00", "usageKW": 0.38},
+      {"time": "01:15", "usageKW": 0.28},
+      {"time": "01:30", "usageKW": 0.37},
+      {"time": "01:45", "usageKW": 0.26},
+      {"time": "02:00", "usageKW": 0.32},
+      {"time": "02:15", "usageKW": 0.29},
+      {"time": "02:30", "usageKW": 0.33},
+      {"time": "02:45", "usageKW": 0.27},
+      {"time": "03:00", "usageKW": 0.31},
+      {"time": "03:15", "usageKW": 0.35},
+      {"time": "03:30", "usageKW": 0.25},
+      {"time": "03:45", "usageKW": 0.36},
+      {"time": "04:00", "usageKW": 0.30},
+      {"time": "04:15", "usageKW": 0.34},
+      {"time": "04:30", "usageKW": 0.27},
+      {"time": "04:45", "usageKW": 0.33},
+      {"time": "05:00", "usageKW": 0.28},
+      {"time": "05:15", "usageKW": 0.32},
+      {"time": "05:30", "usageKW": 0.29},
+      {"time": "05:45", "usageKW": 0.30},
+      {"time": "06:00", "usageKW": 0.31},
+      {"time": "06:15", "usageKW": 0.40},
+      {"time": "06:30", "usageKW": 0.36},
+      {"time": "06:45", "usageKW": 0.23},
+      {"time": "07:00", "usageKW": 0.29},
+      {"time": "07:15", "usageKW": 0.45},
+      {"time": "07:30", "usageKW": 0.20},
+      {"time": "07:45", "usageKW": 0.25},
+      {"time": "08:00", "usageKW": 0.38},
+      {"time": "08:15", "usageKW": 0.55},
+      {"time": "08:30", "usageKW": 0.80},
+      {"time": "08:45", "usageKW": 0.50},
+      {"time": "09:00", "usageKW": 0.75},
+      {"time": "09:15", "usageKW": 1.60},
+      {"time": "09:30", "usageKW": 1.55},
+      {"time": "09:45", "usageKW": 1.85},
+      {"time": "10:00", "usageKW": 1.70},
+      {"time": "10:15", "usageKW": 1.95},
+      {"time": "10:30", "usageKW": 1.98},
+      {"time": "10:45", "usageKW": 2.00},
+      {"time": "11:00", "usageKW": 0.17}
+    ],
+    "roomWiseConsumption": [
+      {"name": "Data Center", "usageKW": 45.2,"status":"High"},
+      {"name": "Lighting", "usageKW": 25.8,"status":"Normal"},
+      {"name": "HVAC System", "usageKW": 38.7,"status":"Normal"},
+      {"name": "Cafeteria", "usageKW": 18.4,"status":"High"},
+      {"name":"Utility","usageKW":14.6,"status":"Normal"},
+       {"name":"Conference Room","usageKW":12.9,"status":"Normal"}
+    ],
+    "energyConsumtion":"38.7 kW",
+    "peakHoursToday": {
+      "expected": "14:00 - 16:00",
+      "estimatedEnergyKW": 140,
+      "keyPoints": [
+        "Reduce HVAC usage during lunch hours",
+        "Shift lighting schedule to evening off-peak hours"
+      ]
+    }
+  }
+}

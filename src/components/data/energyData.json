@@ -1,0 +1,49 @@
+{
+  "home": {
+    "currentUsageKW": 38.7,
+    "yesterday": {
+      "percentage": -12,
+      "status": "Excellent"
+    },
+    "costToday": {
+      "value": 45,
+      "estimatedSaving": 12
+    },
+    "co2Today": {
+      "emitted": 42,
+      "saved": 8
+    },
+    "efficiency": {
+      "percentage": 85,
+      "vsAvg": 2
+    },
+    "dailyTargetProgress": {
+      "used": 127.5,
+      "target": 200,
+      "belowTargetPercentage": 15,
+      "remaining": 22.5
+    },
+    "highUsageAlert": [
+      {
+        "location": "Meeting Room 3B",
+        "overConsumption": 40,
+        "viewDetailsId": 1
+      }
+    ],
+    "peakHours": {
+      "start": "14:00",
+      "end": "16:00"
+    },
+    "topConsumers": [
+      {"name": "Data Center", "usageKW": 45.2},
+      {"name": "Lighting", "usageKW": 25.8},
+      {"name": "HVAC System", "usageKW": 38.7},
+      {"name": "Cafeteria", "usageKW": 18.4},
+      {"name":"Utility","usageKW":14.6},
+       {"name":"Conference Room","usageKW":12.9}
+    ],
+    "energyTips": [
+      "Your HVAC is running at peak during lunch hours when most staff are away. Consider adjusting the schedule to save up to $25/day."
+    ]
+  }
+}
